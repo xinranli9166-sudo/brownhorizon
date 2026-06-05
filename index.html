@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brown Horizon Import LLC | Premium Kitchenware</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .brand-red { color: #e53935; }
+        .bg-brand-red { background-color: #e53935; }
+        .hover-brand-red:hover { background-color: #c62828; }
+        /* 隐藏滚动条 */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased relative">
+
+    <!-- 极简导航栏 -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur shadow-sm z-40 transition-all border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-kitchen-set text-3xl brand-red"></i>
+                    <span class="font-bold text-2xl tracking-tight text-gray-900">Brown Horizon</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-gray-600 hover:text-gray-900 font-medium transition">About Us</a>
+                    <a href="#products" class="text-gray-600 hover:text-gray-900 font-medium transition">Catalog</a>
+                    <a href="#footer" class="text-gray-600 hover:text-gray-900 font-medium transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 首屏巨幕 (Unsplash 氛围图) -->
+    <section class="relative pt-20 pb-32 flex items-center min-h-[90vh] bg-gray-900">
+        <div class="absolute inset-0 z-0">
+            <!-- Unsplash 高端厨房背景 -->
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=1600&auto=format&fit=crop" 
+                 alt="Luxury Kitchen Background" 
+                 class="w-full h-full object-cover opacity-30">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-left pt-12 md:pt-0">
+                <span class="text-sm font-bold tracking-widest text-red-500 uppercase mb-3 block">Global B2B Supply</span>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Functional Design.<br />Exceptional Quality.
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-lg">
+                    Premium cookware, precision knives, and smart kitchen solutions engineered for everyday excellence.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#products" class="bg-brand-red text-white px-8 py-3.5 rounded-full font-bold hover-brand-red transition shadow-lg">
+                        Explore Products
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 relative hidden md:block pl-10">
+                <!-- Unsplash 厨房局部特写 -->
+                <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=800&auto=format&fit=crop" 
+                     alt="Premium Kitchen Setup" 
+                     class="rounded-3xl shadow-2xl object-cover h-[450px] w-full border-4 border-gray-800">
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品目录 (Bing 真实白底产品图 + 消除白边黑科技) -->
+    <section id="products" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Core Product Lines</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">Engineered for durability and modern aesthetics.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 产品 1：锅具 -->
+                <div class="group bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200">
+                    <!-- Bing 白底图 + mix-blend-multiply 去底色 -->
+                    <div class="h-64 p-4 bg-white flex items-center justify-center relative overflow-hidden">
+                        <img src="https://tse1.mm.bing.net/th?q=premium+nonstick+cookware+set+amazon+product+white+background&w=800&h=800&c=7" 
+                             alt="Premium Cookware" 
+                             class="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 bg-gray-50 border-t border-gray-100">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Premium Cookware</h3>
+                        <p class="text-gray-600 text-sm">Professional-grade pots and pans designed for even heating.</p>
+                    </div>
+                </div>
+
+                <!-- 产品 2：刀具 -->
+                <div class="group bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200">
+                    <div class="h-64 p-4 bg-white flex items-center justify-center relative overflow-hidden">
+                        <img src="https://tse1.mm.bing.net/th?q=professional+chef+knife+block+set+amazon+product+white+background&w=800&h=800&c=7" 
+                             alt="Precision Knives" 
+                             class="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 bg-gray-50 border-t border-gray-100">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Precision Knives</h3>
+                        <p class="text-gray-600 text-sm">High-carbon stainless steel cutlery with ergonomic grip.</p>
+                    </div>
+                </div>
+
+                <!-- 产品 3：智能小家电 -->
+                <div class="group bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200">
+                    <div class="h-64 p-4 bg-white flex items-center justify-center relative overflow-hidden">
+                        <img src="https://tse1.mm.bing.net/th?q=smart+kitchen+blender+stainless+steel+amazon+product+white+background&w=800&h=800&c=7" 
+                             alt="Smart Appliances" 
+                             class="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 bg-gray-50 border-t border-gray-100">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Smart Appliances</h3>
+                        <p class="text-gray-600 text-sm">Modern small electronics simplifying food preparation.</p>
+                    </div>
+                </div>
+
+                <!-- 产品 4：厨房收纳 -->
+                <div class="group bg-white rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200">
+                    <div class="h-64 p-4 bg-white flex items-center justify-center relative overflow-hidden">
+                        <img src="https://tse1.mm.bing.net/th?q=glass+food+storage+containers+bamboo+lids+amazon+product+white+background&w=800&h=800&c=7" 
+                             alt="Kitchen Storage" 
+                             class="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 bg-gray-50 border-t border-gray-100">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Eco-Storage Solutions</h3>
+                        <p class="text-gray-600 text-sm">Space-saving, sustainable glass and bamboo organizers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 纯净版页脚 (无表单，联系方式清晰可见) -->
+    <footer id="footer" class="bg-gray-900 text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 mb-12">
+                <div class="text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                        <i class="fa-solid fa-kitchen-set text-2xl text-red-500"></i>
+                        <span class="font-bold text-xl tracking-tight">Brown Horizon</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm">
+                        Delivering uncompromising quality in household essentials and kitchenware for global B2B markets.
+                    </p>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <h4 class="text-lg font-bold mb-4 text-white">Contact Us</h4>
+                    <a href="mailto:brownhorizon@outlook.com" class="text-gray-300 hover:text-white flex items-center justify-center md:justify-end gap-3 text-lg transition">
+                        <i class="fa-solid fa-envelope text-red-500"></i> brownhorizon@outlook.com
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2026 Brown Horizon Import LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- 交互选项 C：悬浮常驻按钮 & 滑出表单 (唯一获客入口) -->
+    <!-- ========================================== -->
+    
+    <!-- 右下角悬浮触发按钮 -->
+    <button onclick="openModal('partnerModal')" class="fixed bottom-8 right-8 w-16 h-16 bg-brand-red text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform z-40 group">
+        <i class="fa-solid fa-handshake text-2xl"></i>
+        <!-- Hover 文字提示 -->
+        <span class="absolute right-20 bg-gray-900 text-white text-sm font-bold px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none shadow-lg">
+            Partner With Us
+        </span>
+    </button>
+
+    <!-- 合作申请弹窗 (默认隐藏) -->
+    <div id="partnerModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300 px-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 md:p-10 relative transform translate-y-10 transition-transform duration-300" id="partnerModalContent">
+            <!-- X 关闭按钮 -->
+            <button onclick="closeModal('partnerModal')" class="absolute top-5 right-5 text-gray-400 hover:text-gray-900 transition bg-gray-100 w-8 h-8 rounded-full flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            
+            <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center text-brand-red mb-6">
+                <i class="fa-solid fa-handshake text-2xl"></i>
+            </div>
+            <h3 class="text-3xl font-extrabold text-gray-900 mb-2">Partner With Us</h3>
+            <p class="text-gray-500 mb-8 leading-relaxed">Request our 2026 bulk pricing catalog and explore distribution opportunities.</p>
+            
+            <form id="partnerForm" onsubmit="handleAjaxSubmit(event, 'partnerForm')" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-1">Company Name *</label>
+                    <input type="text" required class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-1">Work Email *</label>
+                    <input type="email" required class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-1">Inquiry Details</label>
+                    <textarea rows="3" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-brand-red text-white font-bold rounded-lg px-4 py-4 hover-brand-red transition-colors flex justify-center items-center gap-2 text-lg mt-2">
+                    <span>Submit Application</span>
+                </button>
+            </form>
+
+            <!-- 成功提示遮罩层 (打绿勾) -->
+            <div id="partnerForm-success" class="absolute inset-0 bg-white/95 rounded-2xl flex flex-col items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500 z-10 px-8 backdrop-blur-sm">
+                <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6 scale-0 transition-transform duration-500 delay-100" id="partnerForm-check">
+                    <i class="fa-solid fa-check text-green-500 text-4xl"></i>
+                </div>
+                <h4 class="text-2xl font-extrabold text-gray-900 mb-3">Application Received!</h4>
+                <p class="text-gray-600 text-center text-lg">Our team will contact you via <br/><span class="font-bold text-gray-900">brownhorizon@outlook.com</span> shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 交互控制脚本 -->
+    <script>
+        // 打开弹窗
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const content = document.getElementById(modalId + 'Content');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            if(content) {
+                content.classList.remove('translate-y-10');
+                content.classList.add('translate-y-0');
+            }
+        }
+
+        // 关闭弹窗
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const content = document.getElementById(modalId + 'Content');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            if(content) {
+                content.classList.remove('translate-y-0');
+                content.classList.add('translate-y-10'); 
+            }
+        }
+
+        // Ajax 模拟提交与 2 秒自动关闭逻辑
+        function handleAjaxSubmit(e, formId) {
+            e.preventDefault(); 
+            
+            const form = document.getElementById(formId);
+            const btn = form.querySelector('button[type="submit"]');
+            const originalBtnHtml = btn.innerHTML;
+            
+            // 1. 变为加载状态转圈圈
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Processing...</span>';
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+            btn.disabled = true;
+
+            // 2. 模拟网络请求耗时 1.5 秒
+            setTimeout(() => {
+                // 3. 弹出绿勾成功遮罩层
+                const successOverlay = document.getElementById(formId + '-success');
+                successOverlay.classList.remove('opacity-0', 'pointer-events-none');
+                
+                const checkIcon = document.getElementById(formId + '-check');
+                if(checkIcon) checkIcon.classList.remove('scale-0');
+
+                // ==========================================
+                // 4. 停留 2 秒后：清空表单 -> 恢复按钮 -> 关闭弹窗
+                // ==========================================
+                setTimeout(() => {
+                    form.reset(); // 清空用户输入
+                    btn.innerHTML = originalBtnHtml; // 恢复按钮文字
+                    btn.classList.remove('opacity-80', 'cursor-not-allowed');
+                    btn.disabled = false;
+                    
+                    // 隐藏成功绿勾层
+                    successOverlay.classList.add('opacity-0', 'pointer-events-none');
+                    if(checkIcon) checkIcon.classList.add('scale-0');
+                    
+                    // 自动关闭整个弹窗
+                    const parentModal = form.closest('.fixed.inset-0');
+                    if(parentModal) {
+                        closeModal(parentModal.id);
+                    }
+                }, 2000); // 核心：2秒自动消失
+
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
